@@ -1,5 +1,6 @@
 import sympy
 import random
+import math
 
 mn = random.random()*10000
 p = sympy.randprime(mn, mn+10000)
@@ -34,4 +35,4 @@ def decrypt(text):
 print(n)
 print(phi)
 print(encrypt(text))
-print(decrypt(text))
+print(decrypt(encrypt(text)))
