@@ -1,22 +1,15 @@
-import math
+import sympy
 import random
 
-def is_prime(n):
-	if n==1:
-		return False
-	if n==2:
-		return True
-	if n%2==0:
-		return False
-	for i in range(3, math.sqrt(n), 2):
-		if n%i==0:
-			return False
-	return True
+mn = random.random()*10000
+p = sympy.randprime(mn, mn+10000)
+q = sympy.randprime(mn, mn+10000)
 
+n = (p-1) * (q-1)
 
-def genrandom(min_val, max_val):
-	while True:
-		val = math.randint(min_val, max_val)
-		if is_prime(val):
-			return val
-
+e=0
+while True:
+	e = random.randrange(2,n)
+	if math.gcd(e,phi) == 1:
+		break
+d = pow(e,-1, phi)
